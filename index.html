@@ -1,49 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
     <title>Stone Paper Scissors</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <h1 class="heading">Rock Paper Scissors</h1>
-    <div class="choices">
-        <div class="choice" id="rock">
-            <img src="images/rock.png" alt="Rock Image">
-        </div>
-        <div class="choice" id="paper">
-            <img src="images/paper.png" alt="Paper Image">
-        </div>
-        <div class="choice" id="scissors">
-            <img src="images/scissors.png" alt="Scissors Image"></div>
+
+    <div class="choices computerChoices">
+      <div class="choice computerChoice" id="computerRock">
+        <img src="images/rock.png" alt="Rock Image" />
+      </div>
+      <div class="choice computerChoice" id="computerPaper">
+        <img src="images/paper.png" alt="Paper Image" />
+      </div>
+      <div class="choice computerChoice" id="computerScissors">
+        <img src="images/scissors.png" alt="Scissors Image" />
+      </div>
     </div>
     <div class="score-board">
-        <div class="score">
-            <p id="you">0</p>
-            <p>You</p>
-        </div>
+      <div class="score">
+        <p id="computer">0</p>
+        <p>Computer</p>
+      </div>
     </div>
+
     <div class="message-block">
-        <p class="message" id="message">Pick a Move</p>
+      <p class="message" id="message">Pick a Move</p>
     </div>
     <div class="score-board">
-        <div class="score">
-            <p id="computer">0</p>
-            <p>Computer</p>
-        </div>
+      <div class="score">
+        <p id="you">0</p>
+        <p>You</p>
+      </div>
     </div>
-    
-     <div class="choices computerChoices">
-        <div class="choice computerChoice" id="computerRock">
-            <img src="images/rock.png" alt="Rock Image">
-        </div>
-        <div class="choice computerChoice" id="computerPaper">
-            <img src="images/paper.png" alt="Paper Image">
-        </div>
-        <div class="choice computerChoice" id="computerScissors">
-            <img src="images/scissors.png" alt="Scissors Image"></div>
+
+    <div class="choices">
+      <div class="choice" id="rock">
+        <img src="images/rock.png" alt="Rock Image" />
+      </div>
+      <div class="choice" id="paper">
+        <img src="images/paper.png" alt="Paper Image" />
+      </div>
+      <div class="choice" id="scissors">
+        <img src="images/scissors.png" alt="Scissors Image" />
+      </div>
     </div>
+
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
